@@ -15,6 +15,12 @@ with open("input1.txt", "r") as ipt:
     # or for such a small number like 3 
     # you just manually keep track of the current most common 3
 
+    # After checking someone else's solution
+    # I found out it's better to not unpack here
+    # Instead, use math.prod(most_common_list) to calculate
+    # that makes the code work with different retreival count
+    # also more elegent
+
     id1, id2, id3 = count_ingIDs.most_common(3)
     print(f"Day1_1:{id1[0] * id2[0] * id3[0]}")
 
