@@ -92,7 +92,7 @@ def pointValid(p: Point) -> bool:
 
 # So, if you use the pair of points as the diagnal instead of side
 # You'll be free from clockwise/counter-cw discussion and frozenset dedup
-# and if you realize that for each pair of diag, they have the same (y+x) % 2 (grid coloring)
+# and if you realize that for each pair of diag, they have to have the same (y+x) % 2 (grid coloring)
 # xoxox
 # oxoxo
 # xoxox
